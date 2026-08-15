@@ -1,20 +1,7 @@
-import { Layout } from './components/Layout';
-import { registerLicense } from '@syncfusion/ej2-base';
-import { BrowserRouter } from 'react-router-dom';
-registerLicense(import.meta.env.VITE_SYNCFUSION_API_KEY)
-import './App.css';
-import Router from './router/Router/Router';
+import { WeddingInvitation } from "./invitation/WeddingInvitation";
 
 function App() {
-
-
-  return (
-    <Layout>
-      <BrowserRouter>
-        <Router />
-      </BrowserRouter>
-    </Layout>
-  )
+  return <WeddingInvitation />;
 }
 
 export default App;
